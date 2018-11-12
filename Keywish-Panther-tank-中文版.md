@@ -28,5 +28,5 @@
 ![](https://github.com/keywish/keywish-panther-tank/blob/master/Image.png)  
 * The latest information download address: https://github.com/keywish/keywish-panther-tank  
 ###  联系我们
-* 技术支持邮箱: abbott@emakefun.com </br>  
+* 技术支持邮箱: abbott@keywish-robot.com  
 * 售后服务邮箱: cici@keywish-robot.com </br>
