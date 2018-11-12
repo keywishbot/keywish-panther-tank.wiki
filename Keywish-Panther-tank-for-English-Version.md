@@ -36,6 +36,6 @@ entry to proficiency. Every electronic enthusiast can easily get started and rea
 ![](https://github.com/keywish/keywish-panther-tank/blob/master/Image.png)  
 * The latest information download address: https://github.com/keywish/keywish-panther-tank  
 # Please Contact Us
-* Technical support email: abbott@emakefun.com </br>  
+* Technical support email: abbott@keywish-robot.com    
 * Sales email: cici@keywish-robot.com </br>
 
