@@ -24,7 +24,7 @@ entry to proficiency. Every electronic enthusiast can easily get started and rea
 
 
 # Required Best Buy Links
-* [Buy on Amazon]( https://www.amazon.com/dp/B07CFX53W4 ) </br>  
+* [Buy on Amazon]( https://www.amazon.com/dp/B07GBM6N4K ) </br>  
 * [Buy on Aliexpress]( https://www.aliexpress.com/store/product/Tank-Robot-for-Arduino-UNO-R3-Smart-Cars-Super-Starter-Kit-APP-RC-Gravity-Sensing-Remote/3269016_32919990916.html)  
 
 # Video Links
