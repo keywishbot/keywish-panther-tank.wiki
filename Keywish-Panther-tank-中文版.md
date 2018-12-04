@@ -16,7 +16,7 @@
 * Android App控件</br>  
 
 ###  需求购买链接
-* [在亚马逊购买]( https://www.amazon.com/dp/B07CFX53W4 ) </br>  
+* [在亚马逊购买]( https://www.amazon.com/dp/B07GBM6N4K ) </br>  
 * [在速卖通购买]( https://www.aliexpress.com/store/product/Tank-Robot-for-Arduino-UNO-R3-Smart-Cars-Super-Starter-Kit-APP-RC-Gravity-Sensing-Remote/3269016_32919990916.html)  
 
 ###  视频链接
