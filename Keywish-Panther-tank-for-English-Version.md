@@ -1,8 +1,6 @@
 
 # Panther-tank
 ![](https://github.com/keywish/keywish-panther-tank/blob/master/Panther-tank.jpg)
-# Component List
-![](https://github.com/keywish/keywish-panther-tank/blob/master/Component%20list.png)
 # Product Introduce
 "Tank" is ATMEGA328P-PU as the main control chip, and TB6612FGN is used as a multi-functional
 crawler car for motor drive chip. Compared with the traditional car, "Tank" is also equipped with wireless
@@ -13,7 +11,6 @@ adding wifi control, robotic arm, etc.
 entry to proficiency. Every electronic enthusiast can easily get started and realize the functions they want.
 
 # Feature
-
 * High power all metal geared motor</br>  
 * Integral stamping molding kit,easier Installation,tighter</br>  
 * 2400mAH,7.4v ,rechargeable li-battery,longer battery life,and more dynamic</br>  
