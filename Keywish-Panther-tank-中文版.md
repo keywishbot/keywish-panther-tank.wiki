@@ -1,7 +1,6 @@
 ###  Panther-tank
 ![](https://github.com/keywish/keywish-panther-tank/blob/master/Panther-tank.jpg)
-###  元器件列表
-![](https://github.com/keywish/keywish-panther-tank/blob/master/Component%20list.png)
+
 ###  产品介绍
 “Tank”以ATMEGA328P-PU为主控芯片，TB6612FGN为多功能芯片履带式汽车电机驱动芯片。与传统汽车相比，“坦克”还配备了无线功能控制(蓝牙，红外遥控)。它可以自动避开障碍。当然，制造者也可以通过自己的想法添加或减去其他功能，如添加自动跟踪，PS2手柄，增加wifi控制，机械手臂等。
 “坦克”配备了各种材料、技术手册、程序等。每一个电子发烧友都可以很容易地开始并实现他们想要的功能。
